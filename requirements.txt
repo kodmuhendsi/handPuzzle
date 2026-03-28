@@ -1,0 +1,17 @@
+# Hand Gesture Puzzle Game - Compatible Requirements
+# Python 3.10 için test edilmiş ve uyumlu versiyonlar
+
+# Core Libraries
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.0.0
+pygame==2.5.2
+
+# MediaPipe (TensorFlow'suz eski stabil versiyon)
+mediapipe==0.10.5
+
+# Protobuf (MediaPipe 0.10.3 ile uyumlu)
+protobuf==3.20.3
+
+# Opsiyonel ama faydalı
+attrs>=23.1.0
